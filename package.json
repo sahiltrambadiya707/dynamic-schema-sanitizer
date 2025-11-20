@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<YOUR_GITHUB_ORG>/dynamic-schema-sanitizer.git"
+    "url": "git+https://github.com/sahiltrambadiya707/dynamic-schema-sanitizer.git"
   },
   "keywords": [
     "sanitizer",
@@ -33,9 +33,9 @@
   "author": "Sahil Trambadiya",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/<YOUR_GITHUB_ORG>/dynamic-schema-sanitizer/issues"
+    "url": "https://github.com/sahiltrambadiya707/dynamic-schema-sanitizer/issues"
   },
-  "homepage": "https://github.com/<YOUR_GITHUB_ORG>/dynamic-schema-sanitizer#readme",
+  "homepage": "https://github.com/sahiltrambadiya707/dynamic-schema-sanitizer#readme",
   "dependencies": {
     "mongoose": "^7.0.0"
   },
